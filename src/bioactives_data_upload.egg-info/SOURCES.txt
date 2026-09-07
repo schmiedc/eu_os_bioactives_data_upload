@@ -1,0 +1,7 @@
+pyproject.toml
+src/bioactives_data_upload/__init__.py
+src/bioactives_data_upload/paths.py
+src/bioactives_data_upload.egg-info/PKG-INFO
+src/bioactives_data_upload.egg-info/SOURCES.txt
+src/bioactives_data_upload.egg-info/dependency_links.txt
+src/bioactives_data_upload.egg-info/top_level.txt

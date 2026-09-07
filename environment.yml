@@ -1,0 +1,35 @@
+name: bioactives-data-upload
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - python-dotenv
+  - pyyaml
+  - jupyterlab
+  - notebook
+  - pytest
+  - numpy
+  - pandas
+  - matplotlib
+  - matplotlib-venn
+  - seaborn
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - plotly
+  - umap-learn
+  - hdbscan
+  - pacmap
+  - pyod
+  - pycytominer
+  - h5py
+  - pyarrow
+  - openpyxl
+  - sqlalchemy
+  - tqdm
+  - tabulate
+  - networkx
+  - pip:
+    - -e /home/schmied.christopher/FMP_Docs/Projects/eu_os_shared_utils

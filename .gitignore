@@ -1,0 +1,11 @@
+.env
+data/
+input/
+keyfiles/
+feature_select_issue/
+annotations/
+documentation/
+example_upload/
+outputs/
+__pycache__/
+.ipynb_checkpoints/
