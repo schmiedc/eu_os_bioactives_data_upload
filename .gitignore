@@ -10,3 +10,7 @@ outputs/
 __pycache__/
 .ipynb_checkpoints/
 *.egg-info/
+00_cell_profiler_output.ipynb
+00_test.ipynb
+config.json
+*.egg-info/
