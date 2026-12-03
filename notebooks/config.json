@@ -1,7 +1,0 @@
-{
-    "keyfile_directory": "/home/schmied.christopher/FMP_Docs/Projects/eu_os_bioactives_restructure_profiles/keyfiles/",
-    "usc_keyfile": "USC_HepG2_keyfile_USC_Mod_3.csv",
-    "profile_directory": "/media/schmied.christopher/T7 Shield/Datasets/Bioactives_restructure/input/",
-    "output_directory": "/media/schmied.christopher/T7 Shield/Datasets/Bioactives_restructure/output/",
-    "top_path_cpg": "/home/ubuntu/bucket/"
-}

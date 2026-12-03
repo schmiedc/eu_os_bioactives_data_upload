@@ -10,7 +10,10 @@ outputs/
 __pycache__/
 .ipynb_checkpoints/
 *.egg-info/
-00_cell_profiler_output.ipynb
-00_test.ipynb
-config.json
 *.egg-info/
+notebooks/00_cell_profiler_output.ipynb
+notebooks/00_test.ipynb
+notebooks/config.json
+.vscode/
+ECBD_Upload_Process.txt
+project_setup.txt
